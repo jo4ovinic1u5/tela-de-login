@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #caf0f8;
+}
+
+img {
+  width: 40vw;
+  height: 70vh;
+  border-radius: 2rem 0px 0px 2rem;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form {
+  background-color: #00b4d8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 0px 2rem 2rem 0px;
+  width: 40vw;
+  height: 70vh;
+}
+.form h1 {
+  color: #03045e;
+}
+.form form {
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+}
+.form form label {
+  margin-bottom: 0.3rem;
+}
+.form form input {
+  padding: 0.8rem;
+  margin-bottom: 0.3rem;
+  border-radius: 0.5rem;
+  border: 1px solid #03045e;
+}
+.form .entrar {
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.form button {
+  background-color: #03045e;
+  color: white;
+  border-radius: 8px;
+  width: 50%;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.form p {
+  margin-top: 1rem;
+  color: #03045e;
+}
+.form p a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #03045e;
+}/*# sourceMappingURL=style.css.map */
